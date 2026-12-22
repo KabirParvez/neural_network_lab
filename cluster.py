@@ -32,5 +32,5 @@ b = [f[f"arr_{i}"] for i in range(4, 8)]
 code = forward(X, W, b)[2]
 
 print(f"random guessing:         {np.bincount(y).max() / len(y):.3f}  (always say the most common digit)")
-print(f"k-means on 2 AE numbers: {purity(kmeans(code), y):.3f}")
+print(f"k-means on AE numbers: {purity(kmeans(code), y):.3f}")
 print(f"k-means on 784 pixels:   {purity(kmeans(X), y):.3f}")
